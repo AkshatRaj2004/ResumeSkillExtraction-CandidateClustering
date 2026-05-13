@@ -1,0 +1,4 @@
+Name: Aman Gupta
+Skills: HTML, CSS, JavaScript, React, Tailwind
+Experience: Built responsive web apps and dashboards
+Projects: Portfolio website, Weather app

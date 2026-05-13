@@ -1,0 +1,33 @@
+PRIYA VERMA
+M.Tech Artificial Intelligence
+
+----------------------------------------
+SKILLS
+----------------------------------------
+- Java
+- Deep Learning
+- TensorFlow
+- Data Analysis
+- SQL
+
+----------------------------------------
+EXPERIENCE
+----------------------------------------
+- Developed an image recognition system using deep learning
+- Created a student performance prediction model using data analytics
+
+----------------------------------------
+EDUCATION
+----------------------------------------
+- M.Tech in Artificial Intelligence
+
+----------------------------------------
+PROJECTS
+----------------------------------------
+1. Fake News Detection System
+   - Built a machine learning model to identify fake news articles
+     using NLP and classification techniques.
+
+2. AI Virtual Assistant
+   - Developed a voice-enabled AI assistant capable of performing
+     basic automation and query handling tasks.

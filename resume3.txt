@@ -1,0 +1,5 @@
+Name: Priya Verma
+Skills: Java, Spring Boot, SQL, REST APIs
+Experience: Backend developer intern, built scalable APIs
+Education: B.Tech IT
+Projects: E-commerce backend system, Authentication system

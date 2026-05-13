@@ -1,0 +1,5 @@
+Name: Rahul Sharma
+Skills: Python, Machine Learning, NLP, Pandas, Scikit-learn
+Experience: Built sentiment analysis model and recommendation system
+Education: B.Tech CSE
+Projects: Resume classifier, Chatbot using NLP

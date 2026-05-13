@@ -1,0 +1,33 @@
+ARJUN MEHTA
+B.Sc Data Science
+
+----------------------------------------
+SKILLS
+----------------------------------------
+- C++
+- Data Visualization
+- Power BI
+- NumPy
+- Flask
+
+----------------------------------------
+EXPERIENCE
+----------------------------------------
+- Designed an analytics dashboard for sales forecasting
+- Built a web-based data reporting application using Flask
+
+----------------------------------------
+EDUCATION
+----------------------------------------
+- B.Sc in Data Science
+
+----------------------------------------
+PROJECTS
+----------------------------------------
+1. Customer Churn Prediction
+   - Created a predictive model to identify customers likely to leave
+     a subscription-based service.
+
+2. Smart Attendance System
+   - Developed an automated attendance management system with
+     facial recognition integration.
